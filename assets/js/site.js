@@ -1,9 +1,7 @@
-/* The title bar: draws in to a floating glass bar once the page has moved, shows reading progress along its foot,
-   takes the tone of the section under it, and opens as a menu on a narrow screen.
+/* The title bar: full width and clear at the top of the page; once the page moves it draws in to a floating
+   frosted bar with reading progress along its foot, and on a narrow screen it opens as a menu.
    Adapted from the Clove Robotics masthead. */
 (function () {
-  document.documentElement.classList.add('js');
-
   var header = document.querySelector('[data-masthead]');
   var bar = header && header.querySelector('[data-bar]');
   var toggle = header && header.querySelector('[data-menu-toggle]');
@@ -19,18 +17,6 @@
       var progress = travel > 0 ? Math.min(1, window.scrollY / travel) : 0;
       bar.style.setProperty('--p', progress.toFixed(4));
       header.classList.toggle('scrolled', window.scrollY > 8);
-
-      // The sections under the bar decide its tone. Three points along it vote.
-      var box = bar.getBoundingClientRect();
-      var y = box.top + box.height / 2;
-      var dark = [0.25, 0.5, 0.75].filter(function (share) {
-        var under = document.elementsFromPoint(box.left + box.width * share, y).find(function (node) {
-          return !header.contains(node);
-        });
-        return under && under.closest('[data-theme="dark"]');
-      }).length;
-      if (dark >= 2) bar.dataset.theme = 'dark';
-      else delete bar.dataset.theme;
     };
     var schedule = function () {
       if (!frame) frame = requestAnimationFrame(update);
@@ -69,7 +55,7 @@
         items[next < 0 ? items.length - 1 : 0].focus();
       }
     });
-    window.matchMedia('(min-width: 861px)').addEventListener('change', function () {
+    window.matchMedia('(min-width: 761px)').addEventListener('change', function () {
       setOpen(false);
     });
 
@@ -77,29 +63,6 @@
     window.addEventListener('scroll', schedule, { passive: true });
     window.addEventListener('resize', schedule);
     window.addEventListener('load', schedule);
-  }
-
-  // Sections ease in as they reach the screen.
-  var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { rootMargin: '0px 0px -8% 0px' }
-    );
-    reveals.forEach(function (node) {
-      io.observe(node);
-    });
-  } else {
-    reveals.forEach(function (node) {
-      node.classList.add('in');
-    });
   }
 
   var year = document.querySelector('[data-year]');

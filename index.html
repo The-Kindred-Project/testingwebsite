@@ -3,18 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Home | The Kindred Project</title>
-  <meta name="description" content="Giving youth worldwide the tools they need to succeed." />
-  <meta name="theme-color" content="#fdfaf1" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#12152a" media="(prefers-color-scheme: dark)" />
-  <meta property="og:title" content="Home | The Kindred Project" />
-  <meta property="og:description" content="Giving youth worldwide the tools they need to succeed." />
-  <meta property="og:image" content="https://raw.githubusercontent.com/The-Kindred-Project/thekindredproject/c06b0cc91067442ae0d3314c723deaa4febcd5ff/Images/README/Banner/TheKindredProjectBanner.jpg" />
+  <title>The Kindred Project</title>
+  <meta name="description" content="Giving youth worldwide the tools they need to succeed. The Kindred Project and The Kindred Kids, based in Washington, DC." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta property="og:title" content="The Kindred Project" />
+  <meta property="og:description" content="Giving youth worldwide the tools they need to succeed. The Kindred Project and The Kindred Kids, based in Washington, DC." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="https://raw.githubusercontent.com/The-Kindred-Project/thekindredproject/c06b0cc91067442ae0d3314c723deaa4febcd5ff/Images/Logos/TheKindredProjectFavicon.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 <body>
@@ -22,9 +19,10 @@
 
   <header class="masthead" data-masthead>
     <div class="masthead-bar" data-bar>
-      <a class="brand" href="index.html" aria-label="The Kindred Project home">
-        <img class="brand-mark" src="assets/img/kindred-mark.svg" alt="" width="40" height="40" />
-        <span class="brand-name">The Kindred Project<small>Education truly for all</small></span>
+      <a class="brand" href="index.html" aria-label="The Kindred Project, home">
+        <span class="brand-the">The</span>
+        <span class="brand-box">Kindred</span>
+        <span class="brand-project">Project</span>
       </a>
       <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <svg viewBox="0 0 20 20" aria-hidden="true">
@@ -33,136 +31,150 @@
         </svg>
       </button>
       <nav id="site-nav" class="nav" data-nav aria-label="Main">
-        <a href="voicesofkindred.html">Voices of Kindred</a>
-        <a href="ourmission.html">Our Mission</a>
-        <a class="nav-cta" href="getincontact.html">Get in Contact</a>
+        <a href="voicesofkindred.html"><img src="assets/img/btn-voices.svg" alt="Voices of Kindred" width="395" height="150" /></a>
+        <a href="ourmission.html"><img src="assets/img/btn-mission.svg" alt="Our Mission" width="349" height="150" /></a>
+        <a href="getincontact.html"><img src="assets/img/btn-contact.svg" alt="Get In Contact" width="396" height="150" /></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="scrawl hero-hello">welcome &mdash;</p>
+        <h1 class="hero-title">Giving <span class="boxed">youth worldwide</span> the tools they need to <em>succeed.</em></h1>
+        <dl class="ledger">
+          <div><dt>Countries reached</dt><dd>4+</dd></div>
+          <div><dt>Active programs</dt><dd>2</dd></div>
+          <div><dt>Founded</dt><dd>2025</dd></div>
+        </dl>
+      </div>
+      <div class="hero-photos" aria-hidden="true">
+        <img class="snap snap-a" src="assets/img/snap-classroom.svg" alt="" width="570" height="760" />
+        <img class="snap snap-b" src="assets/img/snap-lockers.svg" alt="" width="760" height="570" />
+      </div>
+    </section>
 
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="reveal">
-          <div class="eyebrow">Welcome</div>
-          <h1>Giving youth worldwide the tools they need to <em>succeed.</em></h1>
-          <p class="lede">The Kindred Project works at the intersection of policy, advocacy, and youth empowerment — because every young person deserves access to quality education, regardless of where they were born.</p>
+    <section class="programs wrap" aria-labelledby="programs-title">
+      <div class="section-head">
+        <p class="kicker">Our programs</p>
+        <h2 id="programs-title">Two programs, two age groups.</h2>
+      </div>
+      <div class="program-cards">
+        <figure class="program">
+          <img src="assets/img/logo-kindred-project.svg" alt="The Kindred Project logo" width="400" height="400" loading="lazy" />
+          <figcaption><strong>The Kindred Project</strong><span class="tag">College+</span></figcaption>
+        </figure>
+        <figure class="program program-kids">
+          <img src="assets/img/logo-kindred-kids.svg" alt="The Kindred Kids logo" width="640" height="640" loading="lazy" />
+          <figcaption><strong>The Kindred Kids</strong><span class="tag">High school</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="purpose">
+      <div class="wrap purpose-grid">
+        <p class="kicker">Our purpose</p>
+        <h2 class="purpose-title">Education is a right, <em>not a privilege.</em></h2>
+        <div class="purpose-body">
+          <p>The Kindred Project works at the intersection of policy, advocacy, and youth empowerment &mdash; because every young person deserves access to quality education, regardless of where they were born.</p>
+          <a class="text-link" href="ourmission.html">Learn about our mission</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars wrap" aria-labelledby="pillars-title">
+      <div class="section-head">
+        <p class="kicker">What we do</p>
+        <h2 id="pillars-title">Three pillars of change</h2>
+      </div>
+      <ol class="pillar-list">
+        <li>
+          <a href="voicesofkindred.html">
+            <span class="pillar-num">01</span>
+            <span class="pillar-text"><strong>Amplify Youth Voices</strong>We give students a global stage to share ideas on education policy, equity, and innovation through our Voices of Kindred contest.</span>
+          </a>
+        </li>
+        <li>
+          <a href="ourmission.html">
+            <span class="pillar-num">02</span>
+            <span class="pillar-text"><strong>Advance Education Policy</strong>We advocate for systemic changes that improve access, reduce barriers, and prioritize historically underserved learners.</span>
+          </a>
+        </li>
+        <li>
+          <a href="getincontact.html">
+            <span class="pillar-num">03</span>
+            <span class="pillar-text"><strong>Build Global Community</strong>We connect students, educators, and changemakers across borders &mdash; because diverse perspectives create the most powerful solutions.</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="happening" id="whats-happening" aria-labelledby="happening-title">
+      <div class="wrap">
+        <div class="happening-head">
+          <h2 id="happening-title">What&rsquo;s happening</h2>
+          <p>Stay up to date with contests, webinars, meetups, and more.</p>
+        </div>
+        <div class="board">
+          <a class="pin-note" href="voicesofkindred.html">
+            <span class="pin-note-label">Up next</span>
+            <strong>Voices of Kindred</strong>
+            Our global video submission contest is launching soon.
+            <span class="pin-note-more">Find out more</span>
+          </a>
+          <figure class="polaroid p1"><img src="assets/img/snap-hall-trio.svg" alt="Three students holding The Kindred Project sign in a school hallway" width="760" height="570" loading="lazy" /></figure>
+          <figure class="polaroid p2"><img src="assets/img/snap-desks.svg" alt="Two students holding The Kindred Project sign at their desks" width="570" height="760" loading="lazy" /></figure>
+          <figure class="polaroid p3"><img src="assets/img/snap-stairs.svg" alt="A student smiling with The Kindred Project sign by a staircase" width="760" height="570" loading="lazy" /></figure>
+          <figure class="polaroid p4"><img src="assets/img/snap-classroom-flag.svg" alt="A teacher holding The Kindred Project sign in her classroom" width="570" height="760" loading="lazy" /></figure>
+          <figure class="polaroid p5"><img src="assets/img/snap-maps.svg" alt="A teacher holding The Kindred Project sign beside old maps" width="760" height="570" loading="lazy" /></figure>
+          <figure class="polaroid p6"><img src="assets/img/snap-doorway.svg" alt="Four students holding The Kindred Project sign by a classroom door" width="570" height="760" loading="lazy" /></figure>
+          <p class="scrawl board-note">the sign gets around&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta-inner">
+        <h2>Ready to make a difference?</h2>
+        <div>
+          <p>Join our community of young advocates and help shape the future of education.</p>
           <div class="btn-row">
-            <a href="ourmission.html" class="btn btn-primary">Learn About Our Mission <span class="arrow" aria-hidden="true">→</span></a>
-            <a href="getincontact.html" class="btn btn-ghost">Get In Contact</a>
+            <a class="btn" href="voicesofkindred.html">Submit your voice</a>
+            <a class="btn btn-paper" href="getincontact.html">Get in contact</a>
           </div>
         </div>
-        <div class="hero-art reveal" style="--d: 120ms">
-          <img src="https://raw.githubusercontent.com/The-Kindred-Project/thekindredproject/c06b0cc91067442ae0d3314c723deaa4febcd5ff/Images/Visuals/Props.png" alt="" width="1537" height="1377" fetchpriority="high" />
-        </div>
       </div>
     </section>
-
-    <section class="wrap" aria-label="At a glance">
-      <div class="stats reveal">
-        <div class="stat"><span class="stat-number">4+</span><span class="stat-label">Countries Reached</span></div>
-        <div class="stat"><span class="stat-number">2</span><span class="stat-label">Active Programs</span></div>
-        <div class="stat"><span class="stat-number">2025</span><span class="stat-label">Founded</span></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap purpose">
-        <div class="reveal">
-          <div class="eyebrow">Our Purpose</div>
-          <h2>Education is a right, <em>not a privilege.</em></h2>
-        </div>
-        <div class="reveal" style="--d: 100ms">
-          <p class="lede">By advancing education policy, creating accessibility worldwide, and highlighting youth voices, The Kindred Project is making student dreams turn into a reality — both now, and for the generations to come.</p>
-          <a href="ourmission.html" class="btn btn-ghost">Read our mission <span class="arrow" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top: 0">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="eyebrow">What We Do</div>
-          <h2>Three pillars of change</h2>
-        </div>
-        <div class="pillars">
-          <a href="voicesofkindred.html" class="pillar reveal">
-            <span class="pillar-num">01</span>
-            <h3>Amplify Youth Voices</h3>
-            <p>We give students a global stage to share ideas on education policy, equity, and innovation through our Voices of Kindred contest.</p>
-            <span class="pillar-link">Voices of Kindred <span class="arrow" aria-hidden="true">→</span></span>
-          </a>
-          <a href="ourmission.html" class="pillar reveal" style="--d: 90ms">
-            <span class="pillar-num">02</span>
-            <h3>Advance Education Policy</h3>
-            <p>We advocate for systemic changes that improve access, reduce barriers, and prioritize historically underserved learners.</p>
-            <span class="pillar-link">Our mission <span class="arrow" aria-hidden="true">→</span></span>
-          </a>
-          <a href="getincontact.html" class="pillar reveal" style="--d: 180ms">
-            <span class="pillar-num">03</span>
-            <h3>Build Global Community</h3>
-            <p>We connect students, educators, and changemakers across borders — because diverse perspectives create the most powerful solutions.</p>
-            <span class="pillar-link">Get in contact <span class="arrow" aria-hidden="true">→</span></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="events" style="padding-top: 0">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="eyebrow">Events</div>
-          <h2>What's happening</h2>
-          <p class="lede">Stay up to date with contests, webinars, meetups, and more.</p>
-        </div>
-        <div id="calendar-events" class="calendar reveal"></div>
-      </div>
-    </section>
-
-    <section class="cta section" data-theme="dark">
-      <div class="wrap reveal">
-        <h2>Ready to make a <em>difference?</em></h2>
-        <p class="lede">Join our community of young advocates and help shape the future of education.</p>
-        <div class="btn-row">
-          <a href="voicesofkindred.html" class="btn btn-primary">Submit Your Voice <span class="arrow" aria-hidden="true">→</span></a>
-          <a href="getincontact.html" class="btn btn-ghost">Get In Contact</a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="https://raw.githubusercontent.com/The-Kindred-Project/thekindredproject/c06b0cc91067442ae0d3314c723deaa4febcd5ff/Images/Logos/TheKindredProjectLogo.png" alt="The Kindred Project" width="96" height="96" loading="lazy" />
-          <p class="footer-tagline">Making education truly for all.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Explore</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="voicesofkindred.html">Voices of Kindred</a></li>
-            <li><a href="ourmission.html">Our Mission</a></li>
-            <li><a href="getincontact.html">Get in Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Reach us</h4>
-          <ul>
-            <li><a href="mailto:thekindredproject.outreach@gmail.com">thekindredproject.outreach@gmail.com</a></li>
-            <li>Based in Virginia, USA</li>
-            <li><a href="https://www.gofundme.com/f/empowering-immigrant-youth-through-education" rel="noopener">Support on GoFundMe</a></li>
-          </ul>
-        </div>
+    <div class="wrap footer-grid">
+      <div class="footer-logos">
+        <figure>
+          <img src="assets/img/logo-kindred-project.svg" alt="The Kindred Project logo" width="400" height="400" loading="lazy" />
+          <figcaption>College+</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/logo-kindred-kids.svg" alt="The Kindred Kids logo" width="640" height="640" loading="lazy" />
+          <figcaption>High school</figcaption>
+        </figure>
       </div>
-      <p class="footer-base">© <span data-year>2026</span> The Kindred Project</p>
+      <div class="footer-text">
+        <p class="footer-tagline">Making education truly for all.</p>
+        <p>Washington, DC &middot; connecting students globally</p>
+        <p><a href="mailto:thekindredproject.outreach@gmail.com">thekindredproject.outreach@gmail.com</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="voicesofkindred.html">Voices of Kindred</a>
+        <a href="ourmission.html">Our Mission</a>
+        <a href="getincontact.html">Get In Contact</a>
+      </nav>
     </div>
+    <p class="wrap footer-copy">&copy; <span data-year>2026</span> The Kindred Project</p>
   </footer>
 
   <script src="assets/js/site.js" defer></script>
-  <script src="assets/js/events.js" defer></script>
 </body>
 </html>
