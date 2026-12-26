@@ -65,31 +65,6 @@
     window.addEventListener('load', schedule);
   }
 
-  // Home-page sections drift in as they are reached. Without
-  // IntersectionObserver, or with reduced motion, they simply show.
-  var reveal = document.querySelectorAll('[data-reveal]');
-  if (
-    reveal.length &&
-    'IntersectionObserver' in window &&
-    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  ) {
-    document.documentElement.classList.add('reveal-pending');
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: '0px 0px -6% 0px' }
-    );
-    reveal.forEach(function (el) {
-      observer.observe(el);
-    });
-  }
-
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
