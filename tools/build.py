@@ -134,10 +134,6 @@ HOME = f"""
           <div><dt>Founded</dt><dd>2025</dd></div>
         </dl>
       </div>
-      <div class="hero-photos" aria-hidden="true">
-        <img class="snap snap-a" src="assets/img/snap-classroom.svg" alt="" width="570" height="760" />
-        <img class="snap snap-b" src="assets/img/snap-lockers.svg" alt="" width="760" height="570" />
-      </div>
     </section>
 
     <section class="programs wrap" aria-labelledby="programs-title">
@@ -208,13 +204,6 @@ HOME = f"""
             Our global video submission contest is launching soon.
             <span class="pin-note-more">Find out more</span>
           </a>
-          <figure class="polaroid p1"><img src="assets/img/snap-hall-trio.svg" alt="Three students holding The Kindred Project sign in a school hallway" width="760" height="570" loading="lazy" /></figure>
-          <figure class="polaroid p2"><img src="assets/img/snap-desks.svg" alt="Two students holding The Kindred Project sign at their desks" width="570" height="760" loading="lazy" /></figure>
-          <figure class="polaroid p3"><img src="assets/img/snap-stairs.svg" alt="A student smiling with The Kindred Project sign by a staircase" width="760" height="570" loading="lazy" /></figure>
-          <figure class="polaroid p4"><img src="assets/img/snap-classroom-flag.svg" alt="A teacher holding The Kindred Project sign in her classroom" width="570" height="760" loading="lazy" /></figure>
-          <figure class="polaroid p5"><img src="assets/img/snap-maps.svg" alt="A teacher holding The Kindred Project sign beside old maps" width="760" height="570" loading="lazy" /></figure>
-          <figure class="polaroid p6"><img src="assets/img/snap-doorway.svg" alt="Four students holding The Kindred Project sign by a classroom door" width="570" height="760" loading="lazy" /></figure>
-          <p class="scrawl board-note">the sign gets around&hellip;</p>
         </div>
       </div>
     </section>
