@@ -124,31 +124,29 @@ def page(name, title, description, body):
 # ─── Home ──────────────────────────────────────────────────────────────────────
 HOME = f"""
   <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <p class="scrawl hero-hello">welcome &mdash;</p>
-        <h1 class="hero-title">Giving <span class="boxed">youth worldwide</span> the tools they need to <em>succeed.</em></h1>
+    <section class="hero">
+      <img class="hero-bg" src="assets/img/hero-photo.svg" alt="Three young people talking together at a table" width="1616" height="1080" fetchpriority="high" />
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="scrawl hero-hello">welcome &mdash;</p>
+          <h1 class="hero-title">Giving <span class="boxed">youth worldwide</span> the tools they need to <em>succeed.</em></h1>
+        </div>
+        <dl class="ledger">
+          <div><dt>Countries reached</dt><dd>4+</dd></div>
+          <div><dt>Active programs</dt><dd>2</dd></div>
+          <div><dt>Founded</dt><dd>2025</dd></div>
+        </dl>
       </div>
-      <figure class="hero-photo">
-        <img src="assets/img/hero-photo.svg" alt="Three young people talking together at a table" width="1616" height="1080" fetchpriority="high" />
-        <figcaption>
-          <span class="scrawl">in conversation &mdash;</span>
-          <span class="hero-photo-tag">The Kindred Project</span>
-        </figcaption>
-      </figure>
-      <dl class="ledger">
-        <div><dt>Countries reached</dt><dd>4+</dd></div>
-        <div><dt>Active programs</dt><dd>2</dd></div>
-        <div><dt>Founded</dt><dd>2025</dd></div>
-      </dl>
+      <p class="hero-caption" aria-hidden="true">in conversation &mdash;</p>
     </section>
 
     <section class="programs wrap" aria-labelledby="programs-title">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <p class="kicker">Our programs</p>
         <h2 id="programs-title">Two programs, two age groups.</h2>
       </div>
-      <div class="program-cards">
+      <div class="program-cards" data-reveal>
         <figure class="program">
           <img src="assets/img/logo-kindred-project.svg" alt="The Kindred Project logo" width="400" height="400" loading="lazy" />
           <figcaption><strong>The Kindred Project</strong><span class="tag">College+</span></figcaption>
@@ -161,7 +159,7 @@ HOME = f"""
     </section>
 
     <section class="purpose">
-      <div class="wrap purpose-grid">
+      <div class="wrap purpose-grid" data-reveal>
         <p class="kicker">Our purpose</p>
         <h2 class="purpose-title">Education is a right, <em>not a privilege.</em></h2>
         <div class="purpose-body">
@@ -172,11 +170,11 @@ HOME = f"""
     </section>
 
     <section class="pillars wrap" aria-labelledby="pillars-title">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <p class="kicker">What we do</p>
         <h2 id="pillars-title">Three pillars of change</h2>
       </div>
-      <ol class="pillar-list">
+      <ol class="pillar-list" data-reveal>
         <li>
           <a href="voicesofkindred.html">
             <span class="pillar-num">01</span>
@@ -200,11 +198,11 @@ HOME = f"""
 
     <section class="happening" id="whats-happening" aria-labelledby="happening-title">
       <div class="wrap">
-        <div class="happening-head">
+        <div class="happening-head" data-reveal>
           <h2 id="happening-title">What&rsquo;s happening</h2>
           <p>Stay up to date with contests, webinars, meetups, and more.</p>
         </div>
-        <div class="board">
+        <div class="board" data-reveal>
           <a class="pin-note" href="voicesofkindred.html">
             <span class="pin-note-label">Up next</span>
             <strong>Voices of Kindred</strong>
@@ -216,7 +214,7 @@ HOME = f"""
     </section>
 
     <section class="cta">
-      <div class="wrap cta-inner">
+      <div class="wrap cta-inner" data-reveal>
         <h2>Ready to make a difference?</h2>
         <div>
           <p>Join our community of young advocates and help shape the future of education.</p>
