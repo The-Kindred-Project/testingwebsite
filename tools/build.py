@@ -128,12 +128,19 @@ HOME = f"""
       <div class="hero-copy">
         <p class="scrawl hero-hello">welcome &mdash;</p>
         <h1 class="hero-title">Giving <span class="boxed">youth worldwide</span> the tools they need to <em>succeed.</em></h1>
-        <dl class="ledger">
-          <div><dt>Countries reached</dt><dd>4+</dd></div>
-          <div><dt>Active programs</dt><dd>2</dd></div>
-          <div><dt>Founded</dt><dd>2025</dd></div>
-        </dl>
       </div>
+      <figure class="hero-photo">
+        <img src="assets/img/hero-photo.svg" alt="Three young people talking together at a table" width="1616" height="1080" fetchpriority="high" />
+        <figcaption>
+          <span class="scrawl">in conversation &mdash;</span>
+          <span class="hero-photo-tag">The Kindred Project</span>
+        </figcaption>
+      </figure>
+      <dl class="ledger">
+        <div><dt>Countries reached</dt><dd>4+</dd></div>
+        <div><dt>Active programs</dt><dd>2</dd></div>
+        <div><dt>Founded</dt><dd>2025</dd></div>
+      </dl>
     </section>
 
     <section class="programs wrap" aria-labelledby="programs-title">
